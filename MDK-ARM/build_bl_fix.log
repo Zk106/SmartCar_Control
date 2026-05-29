@@ -1,0 +1,56 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'SmartCar_Bootloader'
+compiling crc.c...
+assembling startup_stm32f103xe.s...
+compiling boot_main.c...
+..\Bootloader\src\boot_main.c(174): error:  #101: "_d" has already been declared in the current scope
+      
+ED_BLINK(3);
+..\Bootloader\src\boot_main.c(231): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(5);   /* Success indication */
+..\Bootloader\src\boot_main.c(235): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(10);  /* Error indication */
+..\Bootloader\src\boot_main.c(329): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(1);
+..\Bootloader\src\boot_main.c: 0 warnings, 4 errors
+compiling stm32f1xx_hal_msp.c...
+..\Src\stm32f1xx_hal_msp.c(23): error:  #20: identifier "AFIO_MAPR_TIM1_REMAP_FULL" is undefined
+                        AFIO_MAPR_TIM1_REMAP_FULL;
+..\Src\stm32f1xx_hal_msp.c: 0 warnings, 1 error
+compiling stm32f1xx_hal_flash_ex.c...
+compiling stm32f1xx_hal_rcc.c...
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c(28): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000U;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c: 0 warnings, 1 error
+compiling ymodem.c...
+compiling system_stm32f1xx.c...
+..\Src\system_stm32f1xx.c(30): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000;
+..\Src\system_stm32f1xx.c: 0 warnings, 1 error
+compiling stm32f1xx_hal.c...
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): warning:  #223-D: function "HAL_NVIC_SetPriorityGrouping" declared implicitly
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): error:  #20: identifier "NVIC_PRIORITYGROUP_4" is undefined
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(8): warning:  #177-D: variable "uwTickFreq"  was declared but never referenced
+  static uint32_t      uwTickFreq = 1000;   /* 1ms */
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c: 2 warnings, 1 error
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling flash_if.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_flash.c...
+compiling gpio.c...
+compiling stm32f1xx_hal_pwr.c...
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c(14): warning:  #1-D: last line of file ends without a newline
+  }
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c: 1 warning, 0 errors
+compiling uart.c...
+".\Objects\SmartCar_Bootloader.axf" - 8 Error(s), 3 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01

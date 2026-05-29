@@ -1,0 +1,117 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'SmartCar_Bootloader'
+compiling stm32f1xx_hal_cortex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.c: 1 warning, 1 error
+compiling stm32f1xx_hal_msp.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Src\stm32f1xx_hal_msp.c(23): error:  #20: identifier "AFIO_MAPR_TIM1_REMAP_FULL" is undefined
+                        AFIO_MAPR_TIM1_REMAP_FULL;
+..\Src\stm32f1xx_hal_msp.c: 1 warning, 2 errors
+compiling boot_main.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Bootloader\src\boot_main.c(174): error:  #101: "_d" has already been declared in the current scope
+      
+ED_BLINK(3);
+..\Bootloader\src\boot_main.c(231): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(5);   /* Success indication */
+..\Bootloader\src\boot_main.c(235): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(10);  /* Error indication */
+..\Bootloader\src\boot_main.c(329): error:  #101: "_d" has already been declared in the current scope
+          
+ED_BLINK(1);
+..\Bootloader\src\boot_main.c: 1 warning, 5 errors
+compiling flash_if.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Bootloader\src\flash_if.c: 1 warning, 1 error
+compiling stm32f1xx_hal_flash_ex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.c: 1 warning, 1 error
+compiling stm32f1xx_hal_flash.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.c: 1 warning, 1 error
+compiling system_stm32f1xx.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Src\system_stm32f1xx.c(30): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000;
+..\Src\system_stm32f1xx.c: 1 warning, 2 errors
+compiling stm32f1xx_hal.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): warning:  #223-D: function "HAL_NVIC_SetPriorityGrouping" declared implicitly
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): error:  #20: identifier "NVIC_PRIORITYGROUP_4" is undefined
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(8): warning:  #177-D: variable "uwTickFreq"  was declared but never referenced
+  static uint32_t      uwTickFreq = 1000;   /* 1ms */
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c: 3 warnings, 2 errors
+compiling stm32f1xx_hal_gpio.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.c: 1 warning, 1 error
+compiling gpio.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Driver\gpio.c: 1 warning, 1 error
+compiling stm32f1xx_hal_rcc.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c(28): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000U;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c: 1 warning, 2 errors
+compiling stm32f1xx_hal_rcc_ex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.c: 1 warning, 1 error
+compiling stm32f1xx_hal_pwr.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c(14): warning:  #1-D: last line of file ends without a newline
+  }
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c: 2 warnings, 1 error
+compiling uart.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Driver\uart.c: 1 warning, 1 error
+".\Objects\SmartCar_Bootloader.axf" - 22 Error(s), 17 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01

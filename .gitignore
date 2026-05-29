@@ -1,0 +1,30 @@
+# 编译器输出
+MDK-ARM/Debug/
+MDK-ARM/RTE/
+*.axf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.htm
+*.map
+*.dep
+*.uvguix.*
+*.scvd
+
+# IDE
+*.uvoptx
+*.uvgui.*
+
+# 构建产物
+Build/
+Output/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 文档生成
+*.bak
+*~

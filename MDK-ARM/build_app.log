@@ -1,0 +1,444 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'SmartCar_App'
+compiling debug.c...
+compiling filter.c...
+compiling main.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\App\main.c(49): warning:  #223-D: function "SystemClock_Config" declared implicitly
+      SystemClock_Config();
+..\App\main.c(131): warning:  #159-D: declaration is incompatible with previous "SystemClock_Config"  (declared at line 49)
+  void SystemClock_Config(void)
+..\App\main.c: 3 warnings, 8 errors
+compiling uart.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Driver\uart.c: 1 warning, 8 errors
+compiling adc.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Driver\adc.c: 1 warning, 8 errors
+compiling stm32f1xx_it.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Src\stm32f1xx_it.c: 1 warning, 8 errors
+compiling iic.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Driver\iic.c: 1 warning, 1 error
+compiling timer.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Driver\timer.c: 1 warning, 8 errors
+compiling encoder.c...
+compiling car_control.c...
+..\App\car_control.c(146): warning:  #177-D: variable "enc_diff"  was declared but never referenced
+      int16_t enc_diff = (enc_r - enc_l) / 2;      /* rotation detect */
+..\App\car_control.c: 1 warning, 0 errors
+compiling gpio.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Driver\gpio.c: 1 warning, 8 errors
+compiling pid.c...
+compiling mahony.c...
+compiling stm32f1xx_hal_uart.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.c: 1 warning, 8 errors
+compiling oled.c...
+compiling system_stm32f1xx.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Src\system_stm32f1xx.c(30): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000;
+..\Src\system_stm32f1xx.c: 1 warning, 2 errors
+compiling attitude.c...
+compiling stm32f1xx_hal_rcc.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c(28): error:  #136: struct "<unnamed>"  has no field "CFGR2"
+      
+CC->CFGR2 = 0x00000000U;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c: 1 warning, 9 errors
+compiling motor.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Device\motor.c(19): error:  #20: identifier "GPIO_PIN_0" is undefined
+      { 1, GPIO_PIN_0, GPIO_PIN_1 },  /* Left */
+..\Device\motor.c(19): error:  #20: identifier "GPIO_PIN_1" is undefined
+      { 1, GPIO_PIN_0, GPIO_PIN_1 },  /* Left */
+..\Device\motor.c(20): error:  #20: identifier "GPIO_PIN_2" is undefined
+      { 2, GPIO_PIN_2, GPIO_PIN_3 }   /* Right */
+..\Device\motor.c(20): error:  #20: identifier "GPIO_PIN_3" is undefined
+      { 2, GPIO_PIN_2, GPIO_PIN_3 }   /* Right */
+..\Device\motor.c: 1 warning, 5 errors
+compiling mpu6050.c...
+compiling stm32f1xx_hal.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): warning:  #223-D: function "HAL_NVIC_SetPriorityGrouping" declared implicitly
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(42): error:  #20: identifier "NVIC_PRIORITYGROUP_4" is undefined
+      HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c(8): warning:  #177-D: variable "uwTickFreq"  was declared but never referenced
+  static uint32_t      uwTickFreq = 1000;   /* 1ms */
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c: 3 warnings, 9 errors
+compiling stm32f1xx_hal_gpio.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_msp.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Src\stm32f1xx_hal_msp.c(23): error:  #20: identifier "AFIO_MAPR_TIM1_REMAP_FULL" is undefined
+                        AFIO_MAPR_TIM1_REMAP_FULL;
+..\Src\stm32f1xx_hal_msp.c: 1 warning, 9 errors
+compiling stm32f1xx_hal_rcc_ex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_tim.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_adc.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_adc.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_flash.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_flash_ex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.c: 1 warning, 8 errors
+compiling stm32f1xx_hal_pwr.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c(14): warning:  #1-D: last line of file ends without a newline
+  }
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c: 2 warnings, 8 errors
+compiling stm32f1xx_hal_cortex.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.c: 1 warning, 8 errors
+assembling startup_stm32f103xe.s...
+compiling stm32f1xx_hal_dma.c...
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(391): error:  #67: expected a "}"
+    ADC1_2_IRQn                 = 18,     /*!< ADC1 and ADC2 global Interrupt                       */
+D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h(480): warning:  #12-D: parsing restarts here after previous syntax error
+  } IRQn_Type;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(22): error:  #101: "RESET" has already been declared in the current scope
+      RESET = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(23): error:  #101: "SET" has already been declared in the current scope
+      SET   = !RESET
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "FlagStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(24): error:  #256: invalid redeclaration of type name "ITStatus"  (declared at line 527 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FlagStatus, ITStatus;
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(27): error:  #101: "DISABLE" has already been declared in the current scope
+      DISABLE = 0,
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(28): error:  #101: "ENABLE" has already been declared in the current scope
+      ENABLE  = !DISABLE
+..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h(29): error:  #256: invalid redeclaration of type name "FunctionalState"  (declared at line 529 of "D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h")
+  } FunctionalState;
+..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.c: 1 warning, 8 errors
+".\Objects\SmartCar_App.axf" - 163 Error(s), 28 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02

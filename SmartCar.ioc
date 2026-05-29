@@ -1,0 +1,305 @@
+#MicroXplorer Configuration settings - do not modify
+File.Version=6
+KeepUserPlacement=false
+Mcu.CPN=STM32F103ZET6
+Mcu.Family=STM32F1
+Mcu.IP0=ADC1
+Mcu.IP1=GPIO
+Mcu.IP2=NVIC
+Mcu.IP3=RCC
+Mcu.IP4=SYS
+Mcu.IP5=TIM1
+Mcu.IP6=TIM2
+Mcu.IP7=TIM3
+Mcu.IP8=USART1
+Mcu.IP9=USART2
+Mcu.IP10=USART3
+Mcu.Package=LQFP144
+Mcu.PinCount=144
+Mcu.UserName=STM32F103ZETx
+Mcu.NumberOfMains=1
+
+# Project
+ProjectWizard.ProjectName=SmartCar_Control
+ProjectWizard.IsUpgrade=false
+ProjectWizard.TargetToolchain=MDK-ARM
+ProjectWizard.ProjectDescription=SmartCar Control System with IAP Bootloader
+ProjectWizard.GenerateDriverLib=YES
+ProjectWizard.ProjectFolder=./
+ProjectWizard.ProjectFilePath=./
+ProjectManager.ConfigureDriverInGenerate=0
+
+# Firmware package
+FW.STM32F1xx.1_1_0=true
+
+# Clock Configuration
+RCC.HSE=Crystal/Ceramic Resonator
+RCC.LSE=Disable
+RCC.PLLSource=HSE
+RCC.PLLMUL=9
+RCC.SYSCLKSource=PLLCLK
+RCC.PRediv=1
+RCC.HCLKFreq_Value=72000000
+RCC.PCLK1Freq_Value=36000000
+RCC.PCLK2Freq_Value=72000000
+RCC.ADCFreq_Value=12000000
+RCC.APB1Prescaler=APB1_DIV2
+RCC.APB2Prescaler=APB2_DIV1
+RCC.AHBFreq_Value=72000000
+
+# SYS
+SYS.Mode=SerialWire
+SYS.TimebaseSource=SysTick
+
+# NVIC
+NVIC.IRQConfig0=USART1_IRQn,0,0,ENABLE
+NVIC.IRQConfig1=USART2_IRQn,0,0,ENABLE
+NVIC.IRQConfig2=USART3_IRQn,0,0,ENABLE
+NVIC.IRQConfig3=TIM1_UP_IRQn,0,0,ENABLE
+NVIC.IRQConfig4=TIM2_IRQn,0,0,ENABLE
+NVIC.IRQConfig5=TIM3_IRQn,0,0,ENABLE
+NVIC.IRQConfig6=ADC1_2_IRQn,0,0,DISABLE
+
+# ADC1
+ADC1.Channel-0\#ChannelRegularConversion=ADC_CHANNEL_4
+ADC1.Rank-0\#ChannelRegularConversion=1
+ADC1.SamplingTime-0\#ChannelRegularConversion=ADC_SAMPLETIME_55CYCLES_5
+ADC1.ClockPrescaler=ADC_CLOCK_SYNC_PCLK_DIV4
+ADC1.Resolution=ADC_RESOLUTION_12B
+
+# TIM1 - PWM Generation (Full Remap: PE9=CH1, PE11=CH2)
+TIM1.Channel-PWM\ Generation1\ CH1=ENABLE
+TIM1.Channel-PWM\ Generation1\ CH2=ENABLE
+TIM1.TIM1_REMAP=Full
+TIM1.Prescaler=0
+TIM1.Period=7199
+TIM1.CounterMode=Up
+TIM1.AutoReloadPreload=ENABLE
+TIM1.OCPolarity-Low\ Level=CH1,CH2
+
+# TIM2 - Encoder Mode
+TIM2.EncoderMode=Encoder Mode TI1 and TI2
+TIM2.Prescaler=0
+TIM2.Period=65535
+TIM2.CounterMode=Up
+TIM2.AutoReloadPreload=DISABLE
+
+# TIM3 - Encoder Mode
+TIM3.EncoderMode=Encoder Mode TI1 and TI2
+TIM3.Prescaler=0
+TIM3.Period=65535
+TIM3.CounterMode=Up
+TIM3.AutoReloadPreload=DISABLE
+
+# USART1 - Debug (115200)
+USART1.Mode=Asynchronous
+USART1.BaudRate=115200
+USART1.WordLength=8
+USART1.StopBits=1
+USART1.Parity=None
+USART1.HardwareFlowControl=None
+
+# USART2 - HC-06 Bluetooth (9600)
+USART2.Mode=Asynchronous
+USART2.BaudRate=9600
+USART2.WordLength=8
+USART2.StopBits=1
+USART2.Parity=None
+USART2.HardwareFlowControl=None
+
+# USART3 - USB-TTL / YModem (115200)
+USART3.Mode=Asynchronous
+USART3.BaudRate=115200
+USART3.WordLength=8
+USART3.StopBits=1
+USART3.Parity=None
+USART3.HardwareFlowControl=None
+
+# ============================================================
+# Pin Configuration
+# ============================================================
+
+# TIM1 (full remap → PE9=CH1, PE11=CH2)
+PE9.Signal=TIM1_CH1
+PE9.GPIOParameters=GPIO_Speed
+PE9.GPIO_Mode=AF_PP
+PE9.GPIO_Speed=MHz_50
+
+PE11.Signal=TIM1_CH2
+PE11.GPIOParameters=GPIO_Speed
+PE11.GPIO_Mode=AF_PP
+PE11.GPIO_Speed=MHz_50
+
+# TIM2 Encoder (PA0=CH1, PA1=CH2)
+PA0.Signal=TIM2_CH1
+PA0.GPIO_Mode=AF_INPUT
+
+PA1.Signal=TIM2_CH2
+PA1.GPIO_Mode=AF_INPUT
+
+# TIM3 Encoder (PA6=CH1, PA7=CH2)
+PA6.Signal=TIM3_CH1
+PA6.GPIO_Mode=AF_INPUT
+
+PA7.Signal=TIM3_CH2
+PA7.GPIO_Mode=AF_INPUT
+
+# USART1 Debug (PA9=TX, PA10=RX)
+PA9.Signal=USART1_TX
+PA9.GPIOParameters=GPIO_Speed
+PA9.GPIO_Mode=AF_PP
+PA9.GPIO_Speed=MHz_50
+
+PA10.Signal=USART1_RX
+PA10.GPIO_Mode=AF_INPUT
+
+# USART2 HC-06 (PA2=TX, PA3=RX)
+PA2.Signal=USART2_TX
+PA2.GPIOParameters=GPIO_Speed
+PA2.GPIO_Mode=AF_PP
+PA2.GPIO_Speed=MHz_50
+
+PA3.Signal=USART2_RX
+PA3.GPIO_Mode=AF_INPUT
+
+# USART3 USB-TTL (PB10=TX, PB11=RX)
+PB10.Signal=USART3_TX
+PB10.GPIOParameters=GPIO_Speed
+PB10.GPIO_Mode=AF_PP
+PB10.GPIO_Speed=MHz_50
+
+PB11.Signal=USART3_RX
+PB11.GPIO_Mode=AF_INPUT
+
+# ADC1 Battery (PA4=ADC1_IN4)
+PA4.Signal=ADC1_IN4
+PA4.GPIO_Mode=ANALOG
+
+# IIC Software bit-bang (PB6=SCL, PB7=SDA)
+# Configured as GPIO_Output (open-drain set in iic.c)
+PB6.Signal=GPIO_Output
+PB6.GPIOParameters=GPIO_Speed
+PB6.GPIO_Mode=GPIO_MODE_OUTPUT_OD
+PB6.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PB6.Label=IIC_SCL
+
+PB7.Signal=GPIO_Output
+PB7.GPIOParameters=GPIO_Speed
+PB7.GPIO_Mode=GPIO_MODE_OUTPUT_OD
+PB7.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PB7.Label=IIC_SDA
+
+# Motor DIR pins (PC0-3 = Push-Pull)
+PC0.Signal=GPIO_Output
+PC0.GPIOParameters=GPIO_Speed
+PC0.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC0.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC0.Label=Motor1_DIR1
+
+PC1.Signal=GPIO_Output
+PC1.GPIOParameters=GPIO_Speed
+PC1.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC1.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC1.Label=Motor1_DIR2
+
+PC2.Signal=GPIO_Output
+PC2.GPIOParameters=GPIO_Speed
+PC2.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC2.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC2.Label=Motor2_DIR1
+
+PC3.Signal=GPIO_Output
+PC3.GPIOParameters=GPIO_Speed
+PC3.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC3.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC3.Label=Motor2_DIR2
+
+# TB6612 Standby (PC4)
+PC4.Signal=GPIO_Output
+PC4.GPIOParameters=GPIO_Speed
+PC4.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC4.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC4.Label=STBY
+
+# LED (PC13, active low)
+PC13.Signal=GPIO_Output
+PC13.GPIOParameters=GPIO_Speed
+PC13.GPIO_Mode=GPIO_MODE_OUTPUT_PP
+PC13.GPIO_Speed=GPIO_SPEED_FREQ_LOW
+PC13.Label=LED
+
+# KEY1 (PE0, pull-up input)
+PE0.Signal=GPI_Input
+PE0.GPIOParameters=GPIO_PuPd
+PE0.GPIO_Mode=GPIO_MODE_INPUT
+PE0.GPIO_PuPd=GPIO_PULLUP
+PE0.Label=KEY1
+
+# KEY2 (PE1, pull-up input)
+PE1.Signal=GPI_Input
+PE1.GPIOParameters=GPIO_PuPd
+PE1.GPIO_Mode=GPIO_MODE_INPUT
+PE1.GPIO_PuPd=GPIO_PULLUP
+PE1.Label=KEY2
+
+# MPU6050 INT (PB0, external interrupt)
+PB0.Signal=GPIO_EXTI0
+PB0.GPIOParameters=GPIO_PuPd
+PB0.GPIO_Mode=GPIO_MODE_IT_FALLING
+PB0.GPIO_PuPd=GPIO_PULLUP
+PB0.Label=MPU6050_INT
+
+# Unused pins - Analog (lowest power)
+PA5.GPIO_Mode=ANALOG
+PA11.GPIO_Mode=ANALOG
+PA12.GPIO_Mode=ANALOG
+PA13.GPIO_Mode=ANALOG
+PA14.GPIO_Mode=ANALOG
+PA15.GPIO_Mode=ANALOG
+PB1.GPIO_Mode=ANALOG
+PB2.GPIO_Mode=ANALOG
+PB3.GPIO_Mode=ANALOG
+PB4.GPIO_Mode=ANALOG
+PB5.GPIO_Mode=ANALOG
+PB8.GPIO_Mode=ANALOG
+PB9.GPIO_Mode=ANALOG
+PB12.GPIO_Mode=ANALOG
+PB13.GPIO_Mode=ANALOG
+PB14.GPIO_Mode=ANALOG
+PB15.GPIO_Mode=ANALOG
+PC5.GPIO_Mode=ANALOG
+PC6.GPIO_Mode=ANALOG
+PC7.GPIO_Mode=ANALOG
+PC8.GPIO_Mode=ANALOG
+PC9.GPIO_Mode=ANALOG
+PC10.GPIO_Mode=ANALOG
+PC11.GPIO_Mode=ANALOG
+PC12.GPIO_Mode=ANALOG
+PD0.GPIO_Mode=ANALOG
+PD1.GPIO_Mode=ANALOG
+PD2.GPIO_Mode=ANALOG
+PD3.GPIO_Mode=ANALOG
+PD4.GPIO_Mode=ANALOG
+PD5.GPIO_Mode=ANALOG
+PD6.GPIO_Mode=ANALOG
+PD7.GPIO_Mode=ANALOG
+PD8.GPIO_Mode=ANALOG
+PD9.GPIO_Mode=ANALOG
+PD10.GPIO_Mode=ANALOG
+PD11.GPIO_Mode=ANALOG
+PD12.GPIO_Mode=ANALOG
+PD13.GPIO_Mode=ANALOG
+PD14.GPIO_Mode=ANALOG
+PD15.GPIO_Mode=ANALOG
+PE2.GPIO_Mode=ANALOG
+PE3.GPIO_Mode=ANALOG
+PE4.GPIO_Mode=ANALOG
+PE5.GPIO_Mode=ANALOG
+PE6.GPIO_Mode=ANALOG
+PE7.GPIO_Mode=ANALOG
+PE8.GPIO_Mode=ANALOG
+PE10.GPIO_Mode=ANALOG
+PE12.GPIO_Mode=ANALOG
+PE13.GPIO_Mode=ANALOG
+PE14.GPIO_Mode=ANALOG
+PE15.GPIO_Mode=ANALOG
